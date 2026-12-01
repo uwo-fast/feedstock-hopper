@@ -29,7 +29,7 @@ jobs:
       # scadman.lock pins bayonet-lock-scad; the setup action installs scadman and syncs it
       # into .scadman/env, which the justfile puts on OPENSCADPATH.
       - name: Install bayonet-lock-scad
-        uses: CameronBrooks11/scadman/setup@v0.1.0-alpha.7
+        uses: CameronBrooks11/scadman/setup@v0.1.0-alpha.11
         with:
           sync: "true"
 
